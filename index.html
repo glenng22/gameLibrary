@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Video Games Library</title>
+    <script src="js/datafile.js"></script>
+    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>Video Games Library</h1>
+
+    <!-- Filters -->
+    <section class="filters">
+        <div class="filter">
+            <label for="genreFilter">Genre</label>
+            <select id="genreFilter"></select>
+        </div>
+
+        <div class="filter">
+            <p>Multiplayer</p>
+            <div id="multiplayerFilters"></div>
+        </div>
+    </section>
+
+    <!-- Feedback -->
+    <p id="message" class="message"></p>
+
+    <!-- Games -->
+    <section id="gamesContainer" class="games"></section>
+
+    <!-- Pagination -->
+    <div id="pagination" class="pagination"></div>
+
+
+</body>
+
+</html>
